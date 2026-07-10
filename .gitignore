@@ -1,0 +1,122 @@
+# =========================
+# Python Bytecode / Cache
+# =========================
+__pycache__/
+*.py[codz]
+*$py.class
+
+# =========================
+# C Extensions
+# =========================
+*.so
+
+# =========================
+# Virtual Environments
+# =========================
+.env
+.envrc
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# =========================
+# Distribution / Packaging
+# =========================
+.Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# Model Files (VERY IMPORTANT FOR RL PROJECT)
+# =========================
+models/
+*.zip
+*.pth
+*.pt
+*.ckpt
+
+# =========================
+# Videos (recorded agent runs)
+# =========================
+videos/
+*.mp4
+*.avi
+*.gif
+
+# =========================
+# Jupyter Notebook
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Testing / Coverage
+# =========================
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+.hypothesis/
+
+# =========================
+# Type Checkers
+# =========================
+.mypy_cache/
+.pyre/
+.pytype/
+.ruff_cache/
+
+# =========================
+# IDE / Editors
+# =========================
+.vscode/
+.idea/
+.spyderproject
+.spyproject
+.ropeproject
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Database
+# =========================
+db.sqlite3
+db.sqlite3-journal
+
+
+.pypirc
+__pypackages__/
+.pdm-python
+.pdm-build/
+.pixi
+.abstra/
+cython_debug/
